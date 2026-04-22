@@ -70,12 +70,16 @@ To use it, point BetterTouchTool's "wake from sleep" trigger at the script (make
 
 ## What each file does
 
+![Daily note view](img/daily-view.png)
+
 ### `daily-notes/template.md`
 
 The template for each daily note. It embeds two Dataview scripts:
 
 - **daily-summary** — groups today's logged tasks by project, shows a day total, and (if `start_time` is set) shows elapsed time and any unaccounted gap.
 - **backlog** — shows open tasks from the `## Short Backlog` section of `Backlog.md`. Only renders on today's note and the template preview.
+
+![Timecard view](img/timecard-view.png)
 
 ### `Timecard.md`
 
